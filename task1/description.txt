@@ -1,0 +1,36 @@
+Title: [LLM-FRONT] Add animations for speech-to-text mode
+
+Description:
+Background
+The chat with an AI assistant can convert Armenian voice to speech using hispeech.ai API.
+
+For now, the listening mode has only one visual indication: the “Mic” icon changes to the “Stop play“ icon and backward.
+We need to add a common animation for the speech recording mode and an indication of the speech length.
+
+Ticket scope
+Add a visual representation of the working voice recording in the src/components/chat/ChatInput.tsx file. When the isRecording flag is true display animation like Claude has:
+(Claude reference image)
+Or chatGPT:
+(ChatGPT reference image)
+
+Recording mode should have 2 buttons: “X” - stop recording and discard; “check” - accept and call the uploadTranscription callback.
+Ideally, the animation should respond to the voice: increase the bar height when the voice is loud and display small dots when there is no speech (see Claude or ChatGPT for reference).
+
+Additional info
+1. Launch project https://github.com/romanpierce69/llm-front locally: create the feature branch from the stage, make sure you added a .env file, installed all dependencies with npm and launched it on localhost:3000.
+2. On the main screen, press this button: (Reference image)
+3. The mock-chat will open, where you can develop and debug the voice recognition mode: (Reference image)
+(Note that it works only with the Armenian language for now)
+
+Acceptance criteria
+1. The new animation is implemented in the new feature branch created from the stage branch in the https://github.com/romanpierce69/llm-front repository
+2. The new feature branch is pushed to the repository and doesn’t have any conflicts with the stage branch
+3. All requirements from the Ticket scope section are implemented
+
+Estimation (hours): 8
+Labels: None
+Members: Moeen Haimer Alabbasi, Roman Lysov, ahmedmanjijibril
+Comments: Roman Lysov added this card to TO DO (5 hours ago)
+Links: 
+- http://hispeech.ai
+- https://github.com/romanpierce69/llm-front
